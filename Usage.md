@@ -7,7 +7,7 @@ Classes
     <div {{bind-attr class=:staticClass dynamicClass isCondition:yes:no}}> .... </div>
  
     {{!-- HTMLBar Method --}}
-    <div class="staticClass {{dynamicCLass}}{{ if isCondition 'yes' 'no'"> .... </div>
+    <div class="staticClass {{dynamicCLass}}{{ if isCondition 'yes' 'no'}}"> .... </div>
 
 Binds
 
