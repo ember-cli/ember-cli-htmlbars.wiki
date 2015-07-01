@@ -12,7 +12,8 @@ Binds
 `<div style="color:{{divColor}}"> .... </div>`
 
 Inline If helper
-`{{!-- Current Method --}}
+`
+{{!-- Current Method --}}
 {{#if authenticated}}
   I'm logged in too!
 {{/if}}
